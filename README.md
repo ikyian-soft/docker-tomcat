@@ -3,4 +3,4 @@
 Tomcat server configured for development.
 
 The server is available on the port 8888.
-The war files are to be places in webapps folder
+The war-files are to be placed in webapps folder
