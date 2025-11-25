@@ -1,0 +1,9 @@
+services:
+  tomcat:
+    image: tomcat:jre25
+    container_name: tomcat
+    restart: unless-stopped
+    volumes:
+      - ./webapps:/usr/local/tomcat/webapps 
+    ports:
+      - "8888:8080"
